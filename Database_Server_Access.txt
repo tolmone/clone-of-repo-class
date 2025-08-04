@@ -1,0 +1,17 @@
+From pgAdmin you can connect to this database with the following credentials:
+
+The database with the schema is uploaded on the Neon Serverless Postgres platform.
+
+
+
+Host name/address	ep-cold-salad-abmhth32-pooler.eu-west-2.aws.neon.tech
+Port                    5432
+Maintenance database	neondb 
+Username	        neondb_owner
+Password	        npg_2MZr3fCSvgaI
+
+
+
+SSL	
+- SSL Mode → require
+- Channel Binding → require 
